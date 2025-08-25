@@ -1,0 +1,19 @@
+{
+  "name": "dt-backend",
+  "version": "1.0.0",
+  "description": "Dev Tinder Backend project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "keywords": [
+    "backend",
+    "nodejs"
+  ],
+  "author": "Lakshya Sharma",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
